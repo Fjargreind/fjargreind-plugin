@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "fjargreind": {
+      "type": "http",
+      "url": "https://mcp.fjargreind.is/mcp"
+    }
+  }
+}

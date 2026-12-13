@@ -1,0 +1,16 @@
+{
+  "name": "fjargreind",
+  "displayName": "Fjárgreind",
+  "version": "0.1.0",
+  "description": "Reported figures, disclosures and market data for Icelandic listed companies, with the source behind every number.",
+  "author": {
+    "name": "Fjárgreind ehf.",
+    "url": "https://fjargreind.is"
+  },
+  "homepage": "https://fjargreind.is/en/docs/mcp",
+  "icon": "./assets/icon.png",
+  "privacyPolicyUrl": "https://fjargreind.is/en/privacy",
+  "documentationUrl": "https://fjargreind.is/en/docs/mcp",
+  "supportUrl": "https://fjargreind.is/en/support",
+  "termsOfServiceUrl": "https://fjargreind.is/en/terms"
+}

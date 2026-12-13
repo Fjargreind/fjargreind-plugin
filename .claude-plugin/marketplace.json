@@ -1,0 +1,17 @@
+{
+  "name": "fjargreind",
+  "owner": {
+    "name": "Fjárgreind ehf.",
+    "url": "https://fjargreind.is"
+  },
+  "metadata": {
+    "description": "The Fjárgreind plugin: Icelandic listed-company figures, disclosures and market data."
+  },
+  "plugins": [
+    {
+      "name": "fjargreind",
+      "source": "./",
+      "description": "Reported figures, disclosures and market data for Icelandic listed companies, with the source behind every number."
+    }
+  ]
+}
